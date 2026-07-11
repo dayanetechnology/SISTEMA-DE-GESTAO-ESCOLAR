@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+</body>
+</html>    
+         
+         <!--========================
+          LANÇAMENTO DE NOTAS
+        ==========================-->
+
+        <section class="card">
+
+            <h2>📝 Lançamento de Notas</h2>
+
+            <div class="campo">
+
+                <label>Selecionar Aluno</label>
+
+                <select id="alunoSelecionado">
+
+                    <option>Selecione um aluno</option>
+
+                </select>
+
+            </div>
+
+            <div class="linha">
+
+                <div class="campo">
+
+                    <label>HTML</label>
+
+                    <input
+                        type="number"
+                        id="notaHTML"
+                        min="0"
+                        max="10"
+                        step="0.1">
+
+                </div>
+
+                <div class="campo">
+
+                    <label>CSS</label>
+
+                    <input
+                        type="number"
+                        id="notaCSS"
+                        min="0"
+                        max="10"
+                        step="0.1">
+
+                </div>
+
+            </div>
+
+            <div class="linha">
+
+                <div class="campo">
+
+                    <label>JavaScript</label>
+
+                    <input
+                        type="number"
+                        id="notaJS"
+                        min="0"
+                        max="10"
+                        step="0.1">
+
+                </div>
+
+                <div class="campo">
+
+                    <label>Banco de Dados</label>
+
+                    <input
+                        type="number"
+                        id="notaBanco"
+                        min="0"
+                        max="10"
+                        step="0.1">
+
+                </div>
+
+            </div>
+
+            <div class="botoes">
+
+                <button
+                    type="button"
+                    id="btnSalvarNotas">
+
+                    💾 Salvar Notas
+
+                </button>
+
+                <button
+                    type="button"
+                    id="btnCalcular">
+
+                    🧮 Calcular Média
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!--========================
+             RESULTADO
+        ==========================-->
+
+        <section class="card">
+
+            <h2>📊 Resultado do Aluno</h2>
+
+            <div id="resultado">
+
+                <h3>Média Final</h3>
+
+                <p id="mediaFinal">0,0</p>
+
+                <div id="situacao">
+
+                    Aguardando lançamento das notas...
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--========================
+              TURMAS
+        ==========================-->
+
+        <section class="card">
+
+            <h2>📚 Turmas</h2>
+
+            <div class="abas">
+
+                <button class="aba ativa">
+
+                    Turma A
+
+                </button>
+
+                <button class="aba">
+
+                    Turma B
+
+                </button>
+
+                <button class="aba">
+
+                    Turma C
+
+                </button>
+
+                <button class="aba">
+
+                    Turma D
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!--========================
+             TURMA A
+        ==========================-->
+
+        <section class="card">
+
+            <h2>👨‍🎓 Turma A</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nome</th>
+
+                        <th>Matrícula</th>
+
+                        <th>HTML</th>
+
+                        <th>CSS</th>
+
+                        <th>JavaScript</th>
+
+                        <th>Banco</th>
+
+                        <th>Média</th>
+
+                        <th>Situação</th>
+
+                        <th>Ações</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="turmaA">
+
+                    <tr>
+
+                        <td>João Silva</td>
+
+                        <td>2026001</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>
+
+                            <button>✏️</button>
+
+                            <button>🗑️</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Maria Souza</td>
+
+                        <td>2026002</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>
+
+                            <button>✏️</button>
+
+                            <button>🗑️</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Carlos Lima</td>
+
+                        <td>2026003</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>
+
+                            <button>✏️</button>
+
+                            <button>🗑️</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Ana Paula</td>
+
+                        <td>2026004</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>
+
+                            <button>✏️</button>
+
+                            <button>🗑️</button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Lucas Ferreira</td>
+
+                        <td>2026005</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>-</td>
+
+                        <td>
+
+                            <button>✏️</button>
+
+                            <button>🗑️</button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+        <!--========================
+        TURMA B
+=========================-->
+
+<section class="card">
+
+    <h2>👨‍🎓 Turma B</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Nome</th>
+                <th>Matrícula</th>
+                <th>HTML</th>
+                <th>CSS</th>
+                <th>JavaScript</th>
+                <th>Banco</th>
+                <th>Média</th>
+                <th>Situação</th>
+                <th>Ações</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="turmaB">
+
+            <tr>
+                <td>Fernanda Alves</td>
+                <td>2026006</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td>
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gabriel Costa</td>
+                <td>2026007</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td>
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Juliana Martins</td>
+                <td>2026008</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td>
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Pedro Henrique</td>
+                <td>2026009</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td>
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Larissa Gomes</td>
+                <td>2026010</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td>
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!--========================
+        TURMA C
+=========================-->
+
+<section class="card">
+
+    <h2>👨‍🎓 Turma C</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Nome</th>
+                <th>Matrícula</th>
+                <th>HTML</th>
+                <th>CSS</th>
+                <th>JavaScript</th>
+                <th>Banco</th>
+                <th>Média</th>
+                <th>Situação</th>
+                <th>Ações</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="turmaC">
+
+            <tr>
+                <td>Marcos Vinícius</td>
+                <td>2026011</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Camila Rocha</td>
+                <td>2026012</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Eduardo Santos</td>
+                <td>2026013</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Patrícia Oliveira</td>
+                <td>2026014</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Ricardo Souza</td>
+                <td>2026015</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!--========================
+        TURMA D
+=========================-->
+
+<section class="card">
+
+    <h2>👨‍🎓 Turma D</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Nome</th>
+                <th>Matrícula</th>
+                <th>HTML</th>
+                <th>CSS</th>
+                <th>JavaScript</th>
+                <th>Banco</th>
+                <th>Média</th>
+                <th>Situação</th>
+                <th>Ações</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="turmaD">
+
+            <tr>
+                <td>Bruno Carvalho</td>
+                <td>2026016</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Amanda Ribeiro</td>
+                <td>2026017</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Felipe Mendes</td>
+                <td>2026018</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Beatriz Lima</td>
+                <td>2026019</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+            <tr>
+                <td>Diego Pereira</td>
+                <td>2026020</td>
+                <td>-</td><td>-</td><td>-</td><td>-</td>
+                <td>-</td><td>-</td>
+                <td><button>✏️</button><button>🗑️</button></td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
